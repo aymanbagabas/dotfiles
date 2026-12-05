@@ -71,6 +71,7 @@ export LESS_TERMCAP_se=$'\E[0m'
 export LESS_TERMCAP_so=$'\E[01;44;32m'
 export LESS_TERMCAP_ue=$'\E[0m'
 export LESS_TERMCAP_us=$'\E[01;33m'
+(( $+commands[bat] )) && export LESSOPEN="| bat --color=always --style=plain --paging=never --binary=as-text %s"
 
 # ── Terminfo ──────────────────────────────────────────────────────────────────
 
