@@ -1,6 +1,5 @@
 #!/usr/bin/env sh
 # Apply macOS system defaults
-# Translated from hosts/darwin.nix system.defaults
 
 set -e
 

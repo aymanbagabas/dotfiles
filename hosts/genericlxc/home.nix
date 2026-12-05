@@ -1,5 +1,0 @@
-{ ... }:
-
-{
-  imports = [ ../headless.nix ];
-}
