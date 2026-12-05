@@ -39,22 +39,27 @@ light-yellow = "#d19a66"
 
 [fonts]
 size = 12
+use-drawable-chars = true
+symbol-map = [
+  { start = "E000", end = "F8FF", font-family = "Symbols Nerd Font Mono" },
+  { start = "F0001", end = "F1AF0", font-family = "Symbols Nerd Font Mono" },
+]
 
 [fonts.regular]
 family = "JetBrains Mono"
-style = "Medium"
+style = "Regular"
 
 [fonts.bold]
 family = "JetBrains Mono"
 style = "Bold"
 
-[fonts.bold_italic]
+[fonts.bold-italic]
 family = "JetBrains Mono"
 style = "Bold Italic"
 
 [fonts.italic]
 family = "JetBrains Mono"
-style = "Medium Italic"
+style = "Italic"
 
 [window]
 decorations = "Transparent"
